@@ -16,4 +16,4 @@ Fall 2026
 
 ## Author
 Akhil Amalean
-Electrical Engineering Student
+
